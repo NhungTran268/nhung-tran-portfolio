@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: nhung-tran-portfolio
+    runtime: node
+    plan: free
+    buildCommand: npm install && npm run build
+    startCommand: npm start
+    autoDeploy: true
+    region: singapore
